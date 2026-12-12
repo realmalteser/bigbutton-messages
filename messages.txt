@@ -1,0 +1,11 @@
+# One message per line. Lines starting with # are ignored.
+BOOM!
+OUCH
+I SAID NO
+Nice try
+STOP IT
+Error 404: patience not found
+Again?
+Self destruct in 3... 2... 1...
+You had one job
+DO NOT PRESS
